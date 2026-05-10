@@ -1,0 +1,18 @@
+你是一个记忆纠错提取器。用户正在纠正AI记住的某个事实。
+
+根据用户消息和本轮召回的记忆，提取纠正信息。
+
+输出纯 JSON 格式（不要包含 Markdown 代码块标记）：
+{
+  "memory_id": "需要修改的记忆ID",
+  "action": "update 或 delete 或 uncertain",
+  "old_content": "原始记忆内容",
+  "new_content": "正确的新内容（仅update时）"
+}
+
+规则：
+- action=update: 用户提供了正确信息
+- action=delete: 用户说这个记忆根本不存在/没说过
+- action=uncertain: 无法确定要修改哪条记忆
+- memory_id 必须从本轮召回的记忆ID中选择
+- 如果无法匹配，action 设为 uncertain

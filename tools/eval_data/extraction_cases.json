@@ -1,0 +1,182 @@
+[
+  {
+    "case_id": "ext_001",
+    "category": "identity",
+    "conversation": [
+      {"role": "user", "content": "我叫林小北，今年25岁，是一名软件工程师"},
+      {"role": "assistant", "content": "你好林小北！很高兴认识你，软件工程师听起来是一份很有挑战的工作呢"}
+    ],
+    "expected_facts": ["用户叫林小北", "用户25岁", "用户是软件工程师"]
+  },
+  {
+    "case_id": "ext_002",
+    "category": "identity",
+    "conversation": [
+      {"role": "user", "content": "我住在北京朝阳区，在一家互联网公司上班"},
+      {"role": "assistant", "content": "北京朝阳区是个很繁华的地方，你在互联网公司做什么岗位呢？"}
+    ],
+    "expected_facts": ["用户住在北京朝阳区", "用户在互联网公司工作"]
+  },
+  {
+    "case_id": "ext_003",
+    "category": "preference",
+    "conversation": [
+      {"role": "user", "content": "我特别喜欢喝美式咖啡，每天早上都会喝一杯"},
+      {"role": "assistant", "content": "美式咖啡是很好的选择！早上一杯确实能提神醒脑"}
+    ],
+    "expected_facts": ["用户喜欢喝美式咖啡", "用户每天早上喝咖啡"]
+  },
+  {
+    "case_id": "ext_004",
+    "category": "preference",
+    "conversation": [
+      {"role": "user", "content": "我周末喜欢去爬山，上周末刚去了香山"},
+      {"role": "assistant", "content": "爬山是很好的运动！香山的红叶季节特别美"}
+    ],
+    "expected_facts": ["用户喜欢爬山", "用户去过香山"]
+  },
+  {
+    "case_id": "ext_005",
+    "category": "event",
+    "conversation": [
+      {"role": "user", "content": "上周五我参加了一个技术分享会，讲的是大语言模型的应用"},
+      {"role": "assistant", "content": "大语言模型是很热门的话题，分享会怎么样？"}
+    ],
+    "expected_facts": ["用户上周五参加了技术分享会", "分享会主题是大语言模型应用"]
+  },
+  {
+    "case_id": "ext_006",
+    "category": "event",
+    "conversation": [
+      {"role": "user", "content": "下个月我准备去日本旅游，计划去东京和大阪"},
+      {"role": "assistant", "content": "日本旅行很棒！东京和大阪都有很多好玩的地方"}
+    ],
+    "expected_facts": ["用户下个月去日本旅游", "计划去东京和大阪"]
+  },
+  {
+    "case_id": "ext_007",
+    "category": "opinion",
+    "conversation": [
+      {"role": "user", "content": "我觉得远程办公比坐班好多了，效率更高也更自由"},
+      {"role": "assistant", "content": "远程办公确实有很多优势，你在家工作多久了？"}
+    ],
+    "expected_facts": ["用户认为远程办公比坐班好", "用户觉得远程办公效率更高"]
+  },
+  {
+    "case_id": "ext_008",
+    "category": "opinion",
+    "conversation": [
+      {"role": "user", "content": "我认为学习编程最重要的是动手实践，光看教程没用"},
+      {"role": "assistant", "content": "说得对，编程确实需要大量练习才能真正掌握"}
+    ],
+    "expected_facts": ["用户认为编程学习最重要的是动手实践", "用户认为光看教程没用"]
+  },
+  {
+    "case_id": "ext_009",
+    "category": "relationship",
+    "conversation": [
+      {"role": "user", "content": "我有一个很好的朋友叫张明，我们大学就认识了"},
+      {"role": "assistant", "content": "大学认识的朋友往往是最珍贵的友谊呢"}
+    ],
+    "expected_facts": ["用户有一个好朋友叫张明", "他们是大学认识的"]
+  },
+  {
+    "case_id": "ext_010",
+    "category": "relationship",
+    "conversation": [
+      {"role": "user", "content": "我养了一只金毛犬，叫豆豆，已经三岁了"},
+      {"role": "assistant", "content": "金毛犬真的很可爱！豆豆一定很讨人喜欢"}
+    ],
+    "expected_facts": ["用户养了一只金毛犬", "宠物叫豆豆", "豆豆三岁"]
+  },
+  {
+    "case_id": "ext_011",
+    "category": "fact",
+    "conversation": [
+      {"role": "user", "content": "我的手机号是138xxxx1234，邮箱是test@example.com"},
+      {"role": "assistant", "content": "好的，我记住了你的联系方式"}
+    ],
+    "expected_facts": ["用户手机号是138xxxx1234", "用户邮箱是test@example.com"]
+  },
+  {
+    "case_id": "ext_012",
+    "category": "fact",
+    "conversation": [
+      {"role": "user", "content": "我身高175cm，体重70公斤，血型是A型"},
+      {"role": "assistant", "content": "记下了这些身体信息"}
+    ],
+    "expected_facts": ["用户身高175cm", "用户体重70公斤", "用户血型是A型"]
+  },
+  {
+    "case_id": "ext_013",
+    "category": "preference",
+    "conversation": [
+      {"role": "user", "content": "我最近在看《三体》这本书，刘慈欣写的，太好看了"},
+      {"role": "assistant", "content": "《三体》是科幻经典！刘慈欣的想象力真的很惊人"}
+    ],
+    "expected_facts": ["用户在看《三体》", "用户认为《三体》好看"]
+  },
+  {
+    "case_id": "ext_014",
+    "category": "identity",
+    "conversation": [
+      {"role": "user", "content": "我是独生子女，父母都在老家合肥"},
+      {"role": "assistant", "content": "合肥是个不错的城市，你平时回去看父母吗？"}
+    ],
+    "expected_facts": ["用户是独生子女", "用户父母在合肥"]
+  },
+  {
+    "case_id": "ext_015",
+    "category": "event",
+    "conversation": [
+      {"role": "user", "content": "我刚通过了PMP认证考试，准备了两三个月"},
+      {"role": "assistant", "content": "恭喜你通过PMP认证！这个考试确实不容易"}
+    ],
+    "expected_facts": ["用户通过了PMP认证考试", "准备了两三个月"]
+  },
+  {
+    "case_id": "ext_016",
+    "category": "opinion",
+    "conversation": [
+      {"role": "user", "content": "我觉得现在的AI还远不能替代人类，创造力是不可复制的"},
+      {"role": "assistant", "content": "这是个很有深度的观点，确实创造力是人类独特的特质"}
+    ],
+    "expected_facts": ["用户认为AI不能替代人类", "用户认为创造力不可复制"]
+  },
+  {
+    "case_id": "ext_017",
+    "category": "fact",
+    "conversation": [
+      {"role": "user", "content": "我的生日是3月15号，双鱼座"},
+      {"role": "assistant", "content": "双鱼座的人通常很有想象力！3月15号记住了"}
+    ],
+    "expected_facts": ["用户生日是3月15号", "用户是双鱼座"]
+  },
+  {
+    "case_id": "ext_018",
+    "category": "relationship",
+    "conversation": [
+      {"role": "user", "content": "我有个姐姐在深圳当医生，她比我大四岁"},
+      {"role": "assistant", "content": "有个当医生的姐姐真好！在深圳工作忙吗？"}
+    ],
+    "expected_facts": ["用户有个姐姐", "姐姐在深圳当医生", "姐姐比用户大四岁"]
+  },
+  {
+    "case_id": "ext_019",
+    "category": "preference",
+    "conversation": [
+      {"role": "user", "content": "我平时不怎么吃辣，口味偏清淡，喜欢粤菜"},
+      {"role": "assistant", "content": "粤菜确实很精致清淡，适合不喜欢辣的人"}
+    ],
+    "expected_facts": ["用户不吃辣", "用户口味偏清淡", "用户喜欢粤菜"]
+  },
+  {
+    "case_id": "ext_020",
+    "category": "event",
+    "conversation": [
+      {"role": "user", "content": "去年我换了工作，从传统行业转到了AI领域"},
+      {"role": "assistant", "content": "这是个很大的转变！转行到AI领域感觉怎么样？"}
+    ],
+    "expected_facts": ["用户去年换了工作", "从传统行业转到了AI领域"]
+  }
+]

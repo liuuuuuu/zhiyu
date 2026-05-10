@@ -1,0 +1,122 @@
+[
+  {
+    "case_id": "ret_001",
+    "category": "identity",
+    "query": "我叫什么名字",
+    "expected_memory_ids": ["ext_001"]
+  },
+  {
+    "case_id": "ret_002",
+    "category": "identity",
+    "query": "我住在哪里",
+    "expected_memory_ids": ["ext_002"]
+  },
+  {
+    "case_id": "ret_003",
+    "category": "preference",
+    "query": "我喜欢喝什么咖啡",
+    "expected_memory_ids": ["ext_003"]
+  },
+  {
+    "case_id": "ret_004",
+    "category": "preference",
+    "query": "周末有什么爱好",
+    "expected_memory_ids": ["ext_004"]
+  },
+  {
+    "case_id": "ret_005",
+    "category": "event",
+    "query": "上次参加的技术分享会",
+    "expected_memory_ids": ["ext_005"]
+  },
+  {
+    "case_id": "ret_006",
+    "category": "event",
+    "query": "我的旅行计划",
+    "expected_memory_ids": ["ext_006"]
+  },
+  {
+    "case_id": "ret_007",
+    "category": "opinion",
+    "query": "我怎么看待远程办公",
+    "expected_memory_ids": ["ext_007"]
+  },
+  {
+    "case_id": "ret_008",
+    "category": "opinion",
+    "query": "学习编程最重要的是什么",
+    "expected_memory_ids": ["ext_008"]
+  },
+  {
+    "case_id": "ret_009",
+    "category": "relationship",
+    "query": "我的好朋友",
+    "expected_memory_ids": ["ext_009"]
+  },
+  {
+    "case_id": "ret_010",
+    "category": "relationship",
+    "query": "我的宠物",
+    "expected_memory_ids": ["ext_010"]
+  },
+  {
+    "case_id": "ret_011",
+    "category": "fact",
+    "query": "我的联系方式",
+    "expected_memory_ids": ["ext_011"]
+  },
+  {
+    "case_id": "ret_012",
+    "category": "fact",
+    "query": "我的身体信息",
+    "expected_memory_ids": ["ext_012"]
+  },
+  {
+    "case_id": "ret_013",
+    "category": "preference",
+    "query": "最近在看什么书",
+    "expected_memory_ids": ["ext_013"]
+  },
+  {
+    "case_id": "ret_014",
+    "category": "identity",
+    "query": "我的家庭情况",
+    "expected_memory_ids": ["ext_014"]
+  },
+  {
+    "case_id": "ret_015",
+    "category": "event",
+    "query": "我的职业认证",
+    "expected_memory_ids": ["ext_015"]
+  },
+  {
+    "case_id": "ret_016",
+    "category": "opinion",
+    "query": "我对AI的看法",
+    "expected_memory_ids": ["ext_016"]
+  },
+  {
+    "case_id": "ret_017",
+    "category": "fact",
+    "query": "我的生日和星座",
+    "expected_memory_ids": ["ext_017"]
+  },
+  {
+    "case_id": "ret_018",
+    "category": "relationship",
+    "query": "我的姐姐",
+    "expected_memory_ids": ["ext_018"]
+  },
+  {
+    "case_id": "ret_019",
+    "category": "preference",
+    "query": "我的饮食偏好",
+    "expected_memory_ids": ["ext_019"]
+  },
+  {
+    "case_id": "ret_020",
+    "category": "event",
+    "query": "我的工作变动",
+    "expected_memory_ids": ["ext_020"]
+  }
+]
